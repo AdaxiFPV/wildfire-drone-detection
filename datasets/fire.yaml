@@ -1,0 +1,11 @@
+# Wildfire Detection Dataset Configuration
+# YOLO format
+
+path: ./datasets/fire  # Dataset root dir
+train: images/train    # Train images
+val: images/val        # Val images
+
+# Classes
+names:
+  0: fire
+  1: smoke
