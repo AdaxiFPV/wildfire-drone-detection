@@ -1,0 +1,34 @@
+# YOLOv8 Wildfire Detection - 依赖环境
+# 适用于：NVIDIA RTX 3060 + CUDA 11.8/12.x + Windows/Linux
+
+# ===== 核心依赖 =====
+ultralytics>=8.0.0          # YOLOv8 官方库
+torch>=2.0.0                # PyTorch（需单独安装 CUDA 版本，见下方说明）
+torchvision>=0.15.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=9.0.0
+PyYAML>=6.0
+tqdm>=4.64.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+scipy>=1.10.0
+pandas>=1.5.0
+
+# ===== 可选：TensorRT 支持 =====
+# tensorrt>=8.6.0           # 需要单独安装，见 NVIDIA 官网
+
+# ===== 安装说明 =====
+#
+# 1. 安装 CUDA 版 PyTorch（RTX 3060 推荐 CUDA 11.8）：
+#    pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+#
+# 2. 安装其余依赖：
+#    pip install -r requirements.txt
+#
+# 3. 验证 CUDA 是否可用：
+#    python -c "import torch; print(torch.cuda.is_available())"
+#
+# 4. （可选）安装 TensorRT：
+#    pip install tensorrt
+#    或从 NVIDIA 官网下载安装包：https://developer.nvidia.com/tensorrt
