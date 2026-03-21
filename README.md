@@ -14,7 +14,7 @@ This project implements a complete wildfire detection pipeline:
 
 | Component | Model |
 |-----------|-------|
-| Training GPU | NVIDIA RTX 3070 |
+| Training GPU | NVIDIA RTX 3060 (6GB) |
 | Edge Device | NVIDIA Jetson Nano |
 | UAV Platform | Holybro X500 |
 | Flight Controller | PX4 |
@@ -37,7 +37,7 @@ wildfire-drone-detection/
 
 ## Quick Start
 
-### 1. Setup Training Environment (Windows + RTX 3070)
+### 1. Setup Training Environment (Windows + RTX 3060)
 
 ```bash
 conda create -n fire python=3.10 -y
